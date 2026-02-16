@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ SocialPulse
+# 📡 OmniMetric
 
 ### Multi-Platform Social Media Intelligence Pipeline
 
@@ -9,7 +9,7 @@
 [![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge&logo=creativecommons&logoColor=white)](#-license)
 [![Status](https://img.shields.io/badge/Status-Production-brightgreen?style=for-the-badge&logo=statuspage&logoColor=white)](#)
 
-**SocialPulse** is a production-grade, config-driven data pipeline that aggregates social media metrics from **5 major platforms** in parallel — with automatic failover across multiple API providers, atomic data persistence, and built-in summary analytics.
+**OmniMetric** is a production-grade, config-driven data pipeline that aggregates social media metrics from **5 major platforms** in parallel — with automatic failover across multiple API providers, atomic data persistence, and built-in summary analytics.
 
 [Features](#-key-features) · [Architecture](#-architecture) · [How It Works](#-how-it-works) · [Platforms](#-supported-platforms) · [Quick Start](#-quick-start)
 
@@ -19,9 +19,9 @@
 
 ## 🎯 What Problem Does This Solve?
 
-Tracking social media performance across Facebook, Instagram, X (Twitter), YouTube, and LinkedIn for **hundreds of profiles** is a nightmare when done manually. SocialPulse automates the entire workflow:
+Tracking social media performance across Facebook, Instagram, X (Twitter), YouTube, and LinkedIn for **hundreds of profiles** is a nightmare when done manually. OmniMetric automates the entire workflow:
 
-| Pain Point | SocialPulse Solution |
+| Pain Point | OmniMetric Solution |
 |---|---|
 | 🐌 Sequential API calls for 100+ profiles | ⚡ **Parallel fetching** with configurable thread pools |
 | 💀 One API quota exceeded = pipeline fails | 🔄 **Auto-failover** across Supermetrics → BrightData → Apify |
@@ -35,7 +35,7 @@ Tracking social media performance across Facebook, Instagram, X (Twitter), YouTu
 
 <div align="center">
 
-<img src="assets/architecture.svg" alt="SocialPulse Architecture" width="100%"/>
+<img src="assets/architecture.svg" alt="OmniMetric Architecture" width="100%"/>
 
 <br/>
 <sub><i>End-to-end pipeline: from profile links in Google Sheets to enriched analytics output</i></sub>
@@ -130,7 +130,7 @@ Tracking social media performance across Facebook, Instagram, X (Twitter), YouTu
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    SocialPulse Pipeline Flow                     │
+│                    OmniMetric Pipeline Flow                     │
 └─────────────────────────────────────────────────────────────────┘
 
  STEP 1 ─ INPUT                STEP 2 ─ FETCH              STEP 3 ─ OUTPUT
@@ -173,7 +173,7 @@ Tracking social media performance across Facebook, Instagram, X (Twitter), YouTu
 ## 📁 Project Structure
 
 ```
-SocialPulse/
+OmniMetric/
 │
 ├── main.py                    # 🚀 Primary orchestrator — parallel fetch + output
 ├── main_reels.py              # 🎬 Facebook reels-specific pipeline
@@ -211,8 +211,8 @@ SocialPulse/
 ### 1️⃣ Clone & Install
 
 ```bash
-git clone https://github.com/shanskarBansal/SocialPulse.git
-cd SocialPulse
+git clone https://github.com/shanskarBansal/OmniMetric.git
+cd OmniMetric
 pip install -r requirements.txt
 ```
 
