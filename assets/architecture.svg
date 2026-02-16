@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 720" font-family="'Segoe UI', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f0c29"/>
+      <stop offset="50%" style="stop-color:#302b63"/>
+      <stop offset="100%" style="stop-color:#24243e"/>
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1e3f;stop-opacity:0.95"/>
+      <stop offset="100%" style="stop-color:#16162e;stop-opacity:0.95"/>
+    </linearGradient>
+    <linearGradient id="fbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1877F2"/>
+      <stop offset="100%" style="stop-color:#0d5bbf"/>
+    </linearGradient>
+    <linearGradient id="igGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E4405F"/>
+      <stop offset="100%" style="stop-color:#C13584"/>
+    </linearGradient>
+    <linearGradient id="xGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1DA1F2"/>
+      <stop offset="100%" style="stop-color:#0d8ecf"/>
+    </linearGradient>
+    <linearGradient id="ytGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF0000"/>
+      <stop offset="100%" style="stop-color:#cc0000"/>
+    </linearGradient>
+    <linearGradient id="liGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A66C2"/>
+      <stop offset="100%" style="stop-color:#084e96"/>
+    </linearGradient>
+    <linearGradient id="apiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f7971e"/>
+      <stop offset="100%" style="stop-color:#ffd200"/>
+    </linearGradient>
+    <linearGradient id="orchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="outGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#11998e"/>
+      <stop offset="100%" style="stop-color:#38ef7d"/>
+    </linearGradient>
+    <linearGradient id="sumGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fc4a1a"/>
+      <stop offset="100%" style="stop-color:#f7b733"/>
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="115%" height="115%">
+      <feDropShadow dx="2" dy="3" stdDeviation="4" flood-color="#000" flood-opacity="0.4"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1100" height="720" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Title -->
+  <text x="550" y="45" text-anchor="middle" fill="#fff" font-size="26" font-weight="700" letter-spacing="1">⚡ SocialPulse — System Architecture</text>
+  <line x1="350" y1="55" x2="750" y2="55" stroke="#667eea" stroke-width="2" opacity="0.6"/>
+
+  <!-- ===== COLUMN 1: Social Platforms (Input) ===== -->
+  <text x="110" y="90" text-anchor="middle" fill="#aaa" font-size="13" font-weight="600" letter-spacing="2">PLATFORMS</text>
+
+  <!-- Facebook -->
+  <rect x="30" y="108" width="160" height="52" rx="10" fill="url(#fbGrad)" filter="url(#shadow)"/>
+  <text x="110" y="130" text-anchor="middle" fill="#fff" font-size="20">📘</text>
+  <text x="110" y="150" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Facebook</text>
+
+  <!-- Instagram -->
+  <rect x="30" y="178" width="160" height="52" rx="10" fill="url(#igGrad)" filter="url(#shadow)"/>
+  <text x="110" y="200" text-anchor="middle" fill="#fff" font-size="20">📸</text>
+  <text x="110" y="220" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">Instagram</text>
+
+  <!-- X / Twitter -->
+  <rect x="30" y="248" width="160" height="52" rx="10" fill="url(#xGrad)" filter="url(#shadow)"/>
+  <text x="110" y="270" text-anchor="middle" fill="#fff" font-size="20">🐦</text>
+  <text x="110" y="290" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">X (Twitter)</text>
+
+  <!-- YouTube -->
+  <rect x="30" y="318" width="160" height="52" rx="10" fill="url(#ytGrad)" filter="url(#shadow)"/>
+  <text x="110" y="340" text-anchor="middle" fill="#fff" font-size="20">▶️</text>
+  <text x="110" y="360" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">YouTube</text>
+
+  <!-- LinkedIn -->
+  <rect x="30" y="388" width="160" height="52" rx="10" fill="url(#liGrad)" filter="url(#shadow)"/>
+  <text x="110" y="410" text-anchor="middle" fill="#fff" font-size="20">💼</text>
+  <text x="110" y="430" text-anchor="middle" fill="#fff" font-size="13" font-weight="600">LinkedIn</text>
+
+  <!-- ===== COLUMN 2: API Providers ===== -->
+  <text x="355" y="90" text-anchor="middle" fill="#aaa" font-size="13" font-weight="600" letter-spacing="2">API PROVIDERS</text>
+
+  <rect x="265" y="130" width="180" height="44" rx="8" fill="url(#cardGrad)" stroke="#f7971e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="355" y="157" text-anchor="middle" fill="#ffd200" font-size="13" font-weight="600">🔗 Supermetrics API</text>
+
+  <rect x="265" y="190" width="180" height="44" rx="8" fill="url(#cardGrad)" stroke="#f7971e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="355" y="217" text-anchor="middle" fill="#ffd200" font-size="13" font-weight="600">🌐 BrightData API</text>
+
+  <rect x="265" y="250" width="180" height="44" rx="8" fill="url(#cardGrad)" stroke="#f7971e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="355" y="277" text-anchor="middle" fill="#ffd200" font-size="13" font-weight="600">🤖 Apify Actors</text>
+
+  <rect x="265" y="310" width="180" height="44" rx="8" fill="url(#cardGrad)" stroke="#f7971e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="355" y="337" text-anchor="middle" fill="#ffd200" font-size="13" font-weight="600">📊 YouTube Data API</text>
+
+  <rect x="265" y="370" width="180" height="44" rx="8" fill="url(#cardGrad)" stroke="#f7971e" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="355" y="397" text-anchor="middle" fill="#ffd200" font-size="13" font-weight="600">📋 Google Sheets API</text>
+
+  <!-- ===== COLUMN 3: Orchestration Engine ===== -->
+  <text x="610" y="90" text-anchor="middle" fill="#aaa" font-size="13" font-weight="600" letter-spacing="2">ORCHESTRATION</text>
+
+  <rect x="510" y="115" width="200" height="320" rx="14" fill="url(#cardGrad)" stroke="url(#orchGrad)" stroke-width="2" filter="url(#shadow)"/>
+  <text x="610" y="145" text-anchor="middle" fill="#b8b8ff" font-size="14" font-weight="700">⚙️ Pipeline Engine</text>
+
+  <rect x="530" y="160" width="160" height="34" rx="6" fill="#2a2a5a"/>
+  <text x="610" y="182" text-anchor="middle" fill="#9ecfff" font-size="11" font-weight="500">ThreadPoolExecutor</text>
+
+  <rect x="530" y="202" width="160" height="34" rx="6" fill="#2a2a5a"/>
+  <text x="610" y="224" text-anchor="middle" fill="#9ecfff" font-size="11" font-weight="500">Parallel Fetching</text>
+
+  <rect x="530" y="244" width="160" height="34" rx="6" fill="#2a2a5a"/>
+  <text x="610" y="266" text-anchor="middle" fill="#9ecfff" font-size="11" font-weight="500">Auto-Failover Logic</text>
+
+  <rect x="530" y="286" width="160" height="34" rx="6" fill="#2a2a5a"/>
+  <text x="610" y="308" text-anchor="middle" fill="#9ecfff" font-size="11" font-weight="500">Atomic CSV Writes</text>
+
+  <rect x="530" y="328" width="160" height="34" rx="6" fill="#2a2a5a"/>
+  <text x="610" y="350" text-anchor="middle" fill="#9ecfff" font-size="11" font-weight="500">Reel/Video Enrichment</text>
+
+  <rect x="530" y="370" width="160" height="34" rx="6" fill="#2a2a5a"/>
+  <text x="610" y="392" text-anchor="middle" fill="#9ecfff" font-size="11" font-weight="500">YAML Config Driven</text>
+
+  <!-- ===== COLUMN 4: Outputs ===== -->
+  <text x="910" y="90" text-anchor="middle" fill="#aaa" font-size="13" font-weight="600" letter-spacing="2">OUTPUTS</text>
+
+  <rect x="810" y="120" width="200" height="56" rx="10" fill="url(#cardGrad)" stroke="#38ef7d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="910" y="145" text-anchor="middle" fill="#38ef7d" font-size="14" font-weight="600">📁 CSV Files</text>
+  <text x="910" y="164" text-anchor="middle" fill="#88ddaa" font-size="10">Atomic writes • Timestamped</text>
+
+  <rect x="810" y="192" width="200" height="56" rx="10" fill="url(#cardGrad)" stroke="#38ef7d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="910" y="217" text-anchor="middle" fill="#38ef7d" font-size="14" font-weight="600">📊 Google Sheets</text>
+  <text x="910" y="236" text-anchor="middle" fill="#88ddaa" font-size="10">Auto-sync • Multi-tab</text>
+
+  <rect x="810" y="264" width="200" height="56" rx="10" fill="url(#cardGrad)" stroke="#38ef7d" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="910" y="289" text-anchor="middle" fill="#38ef7d" font-size="14" font-weight="600">📋 Status Reports</text>
+  <text x="910" y="308" text-anchor="middle" fill="#88ddaa" font-size="10">Per-profile • Error tracking</text>
+
+  <!-- ===== ROW 2: Summary Analytics ===== -->
+  <rect x="510" y="470" width="500" height="130" rx="14" fill="url(#cardGrad)" stroke="url(#sumGrad)" stroke-width="2" filter="url(#shadow)"/>
+  <text x="760" y="500" text-anchor="middle" fill="#f7b733" font-size="16" font-weight="700">📈 Summary Analytics Engine</text>
+
+  <rect x="530" y="515" width="130" height="32" rx="6" fill="#2a2a5a"/>
+  <text x="595" y="536" text-anchor="middle" fill="#ffcc80" font-size="10" font-weight="500">Engagement Metrics</text>
+
+  <rect x="675" y="515" width="130" height="32" rx="6" fill="#2a2a5a"/>
+  <text x="740" y="536" text-anchor="middle" fill="#ffcc80" font-size="10" font-weight="500">View Bucketing</text>
+
+  <rect x="820" y="515" width="170" height="32" rx="6" fill="#2a2a5a"/>
+  <text x="905" y="536" text-anchor="middle" fill="#ffcc80" font-size="10" font-weight="500">Cross-Platform Rollups</text>
+
+  <rect x="530" y="555" width="130" height="32" rx="6" fill="#2a2a5a"/>
+  <text x="595" y="576" text-anchor="middle" fill="#ffcc80" font-size="10" font-weight="500">Date Filtering</text>
+
+  <rect x="675" y="555" width="130" height="32" rx="6" fill="#2a2a5a"/>
+  <text x="740" y="576" text-anchor="middle" fill="#ffcc80" font-size="10" font-weight="500">Follower Tracking</text>
+
+  <rect x="820" y="555" width="170" height="32" rx="6" fill="#2a2a5a"/>
+  <text x="905" y="576" text-anchor="middle" fill="#ffcc80" font-size="10" font-weight="500">Automated Sheet Export</text>
+
+  <!-- ===== Input Source ===== -->
+  <rect x="30" y="500" width="200" height="80" rx="12" fill="url(#cardGrad)" stroke="#667eea" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="130" y="530" text-anchor="middle" fill="#b8b8ff" font-size="14" font-weight="700">📥 Input Source</text>
+  <text x="130" y="550" text-anchor="middle" fill="#8888cc" font-size="11">Google Sheets</text>
+  <text x="130" y="567" text-anchor="middle" fill="#8888cc" font-size="10">Profile links • Channel IDs</text>
+
+  <!-- ===== Arrows: Platforms → API Providers ===== -->
+  <line x1="190" y1="134" x2="265" y2="152" stroke="#5588dd" stroke-width="1.5" opacity="0.6" marker-end="url(#arrowBlue)"/>
+  <line x1="190" y1="204" x2="265" y2="212" stroke="#5588dd" stroke-width="1.5" opacity="0.6"/>
+  <line x1="190" y1="274" x2="265" y2="272" stroke="#5588dd" stroke-width="1.5" opacity="0.6"/>
+  <line x1="190" y1="344" x2="265" y2="332" stroke="#5588dd" stroke-width="1.5" opacity="0.6"/>
+  <line x1="190" y1="414" x2="265" y2="392" stroke="#5588dd" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Arrows: API Providers → Orchestration -->
+  <line x1="445" y1="152" x2="510" y2="185" stroke="#e8a838" stroke-width="1.5" opacity="0.6"/>
+  <line x1="445" y1="212" x2="510" y2="225" stroke="#e8a838" stroke-width="1.5" opacity="0.6"/>
+  <line x1="445" y1="272" x2="510" y2="265" stroke="#e8a838" stroke-width="1.5" opacity="0.6"/>
+  <line x1="445" y1="332" x2="510" y2="305" stroke="#e8a838" stroke-width="1.5" opacity="0.6"/>
+  <line x1="445" y1="392" x2="510" y2="390" stroke="#e8a838" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Arrows: Orchestration → Outputs -->
+  <line x1="710" y1="170" x2="810" y2="148" stroke="#38ef7d" stroke-width="2" opacity="0.7"/>
+  <line x1="710" y1="220" x2="810" y2="220" stroke="#38ef7d" stroke-width="2" opacity="0.7"/>
+  <line x1="710" y1="290" x2="810" y2="292" stroke="#38ef7d" stroke-width="2" opacity="0.7"/>
+
+  <!-- Arrow: Orchestration → Summary -->
+  <line x1="610" y1="435" x2="610" y2="470" stroke="#f7b733" stroke-width="2" opacity="0.7"/>
+  <polygon points="605,468 615,468 610,478" fill="#f7b733" opacity="0.7"/>
+
+  <!-- Arrow: Input Source → Orchestration -->
+  <path d="M 230 540 Q 370 540 460 380 L 510 340" fill="none" stroke="#667eea" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.5"/>
+
+  <!-- Arrow: Input Source → Platforms -->
+  <line x1="130" y1="500" x2="130" y2="445" stroke="#667eea" stroke-width="1.5" stroke-dasharray="6,4" opacity="0.5"/>
+  <polygon points="125,447 135,447 130,440" fill="#667eea" opacity="0.5"/>
+
+  <!-- Legend -->
+  <rect x="30" y="630" width="1040" height="70" rx="10" fill="#1a1a3a" opacity="0.7"/>
+  <text x="60" y="655" fill="#aaa" font-size="12" font-weight="600">LEGEND:</text>
+  <rect x="130" y="643" width="14" height="14" rx="3" fill="#1877F2"/>
+  <text x="150" y="655" fill="#ccc" font-size="11">Social Platforms</text>
+  <rect x="270" y="643" width="14" height="14" rx="3" fill="#ffd200"/>
+  <text x="290" y="655" fill="#ccc" font-size="11">API Layer</text>
+  <rect x="370" y="643" width="14" height="14" rx="3" fill="#764ba2"/>
+  <text x="390" y="655" fill="#ccc" font-size="11">Orchestration</text>
+  <rect x="500" y="643" width="14" height="14" rx="3" fill="#38ef7d"/>
+  <text x="520" y="655" fill="#ccc" font-size="11">Outputs</text>
+  <rect x="600" y="643" width="14" height="14" rx="3" fill="#f7b733"/>
+  <text x="620" y="655" fill="#ccc" font-size="11">Analytics</text>
+
+  <text x="60" y="682" fill="#888" font-size="10">Solid lines = data flow</text>
+  <text x="230" y="682" fill="#888" font-size="10">Dashed lines = config/input</text>
+  <text x="440" y="682" fill="#888" font-size="10">All fetchers run in parallel via ThreadPoolExecutor</text>
+  <text x="780" y="682" fill="#888" font-size="10">Auto-failover between API providers</text>
+</svg>
+
